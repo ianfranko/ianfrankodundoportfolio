@@ -1,36 +1,45 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Ian Frank Odundo — Portfolio
 
-## Getting Started
+A world-class personal portfolio for Ian Frank Odundo — Digital Marketing Manager, Full-Stack Developer & Product Designer.
 
-First, run the development server:
+Dark, techy, and bold. Built with **Next.js 16, React 19, Tailwind CSS v4, and Framer Motion**. Fully static — deploys anywhere in one click.
+
+## Sections
+
+- **Hero** — animated headline with rotating roles + terminal cursor
+- **Tech marquee** — the working stack, scrolling
+- **Impact metrics** — count-up stats (KES 35M+, 130+ videos/mo, 75% sales lift, 40+ schools)
+- **About** — narrative + Builder / Grind / Explorer pillars
+- **Experience** — animated vertical timeline
+- **Projects** — featured spotlights (Sauti, WANAC, House of Maji AI) + grid
+- **Skills** — categorized toolkit, education & certifications
+- **Contact** — email, phone, socials
+
+## Develop
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm install
+npm run dev        # http://localhost:3000
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Build
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```bash
+npm run build
+npm start
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+The site prerenders to fully static HTML — no server required.
 
-## Learn More
+## Deploy
 
-To learn more about Next.js, take a look at the following resources:
+**Vercel (recommended):** push to GitHub, import the repo at [vercel.com/new](https://vercel.com/new). Zero config.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+**Netlify:** build command `npm run build`, publish directory `.next` (or use `@netlify/plugin-nextjs`).
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Editing content
 
-## Deploy on Vercel
+All content lives in one file — **`src/lib/data.ts`**. Edit profile, metrics, experience, projects, and skills there; every section updates automatically.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- Replace the CV download: swap `public/Ian-Frank-Odundo-CV.pdf`.
+- Update social links + the canonical domain in `src/lib/data.ts` (`profile.socials`) and `src/app/layout.tsx` (`siteUrl`).
